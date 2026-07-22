@@ -1,329 +1,329 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // Doc §7: TODO el texto visible de la landing sale de este archivo.
 // Los componentes solo leen de aquí; nunca tienen texto propio.
-// Idioma: neerlandés (nl) — copy idéntico a la página original.
+// Idioma: esloveno (sl) — transcreación adaptada al mercado esloveno.
 // Convención "*Rich": array de segmentos {t, b?, hi?} para énfasis inline
 // (b = negrita, hi = resaltado verde). Se renderiza con RichText.astro.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const copy = {
   metadata: {
-    lang: 'nl',
-    title: 'Het beste 5⭐ slowcooker kookboek met 141 fantastische recepten',
+    lang: 'sl',
+    title: 'Najboljša 5⭐ kuharska knjiga za slow cooker s 141 fantastičnimi recepti',
     description:
-      'Zonder kookstress rond 17.00 aan tafel? 141 heerlijke, gezonde slowcooker recepten met gewone supermarkt-ingrediënten en een korte voorbereiding. 16.500+ gezinnen koken mee en geven gemiddeld 5 sterren.',
-    canonical: 'https://pocasno-kuhanje.crearis.online',
+      'Želite večerjo brez stresa točno ob 19.00? 141 okusnih, zdravih receptov za slow cooker z običajnimi sestavinami iz trgovine in hitro pripravo. Več kot 16.500 družin že kuha z njimi in jim daje povprečno oceno 5 zvezdic.',
+    canonical: 'https://pocasi-kuhajmo.crearis.online',
     ogImage: '/og-cover.webp',
     ogType: 'website',
-    ogLocale: 'nl_NL',
-    siteName: 'Slowcooker kookboek',
+    ogLocale: 'sl_SI',
+    siteName: 'Kuharska knjiga za slow cooker',
   },
 
   a11y: {
-    skipToContent: 'Ga naar hoofdinhoud',
-    reviewsRegion: 'Reviews van kopers',
-    valuePropsRegion: 'Voordelen in het kort',
-    footerNav: 'Footer',
-    starsLabel: 'sterren',
+    skipToContent: 'Preskoči na glavno vsebino',
+    reviewsRegion: 'Mnenja strank',
+    valuePropsRegion: 'Prednosti na kratko',
+    footerNav: 'Navigacija v nogi',
+    starsLabel: 'zvezdic',
   },
 
   hero: {
-    title: 'Slowcooker kookboek',
-    subtitle: 'Zonder kookstress aan tafel aanschuiven? Dat wil toch iedereen!',
+    title: 'Kuharska knjiga za slow cooker',
+    subtitle: 'Usesti se za mizo brez stresa in hitenja? O tem sanja vsak!',
     socialProof: {
-      strong: '16.500+ gezinnen',
-      rest: ' koken met deze recepten en geven ze gemiddeld',
+      strong: 'Več kot 16.500 družin',
+      rest: ' že kuha po teh receptih in jim daje povprečno oceno',
       stars: 5,
     },
-    ctaPrimary: { label: 'Bestel als e-books (pdf)', sub: 'goedkoper én gelijk in je mail' },
-    ctaSecondary: { label: 'Bestel hardcover kookboek', sub: 'levering Nederland' },
-    ctaTertiary: { label: 'Bestel hardcover kookboek', sub: 'levering Buitenland' },
+    ctaPrimary: { label: 'Naroči kot e-knjigo (PDF)', sub: 'ugodneje in takoj v tvojem e-nabiralniku' },
+    ctaSecondary: { label: 'Naroči knjigo s trdimi platnicami', sub: 'z dostavo po Sloveniji' },
+    ctaTertiary: { label: 'Naroči knjigo s trdimi platnicami', sub: 'z dostavo v tujino' },
     noteRich: [
-      { t: 'In het hardcover kookboek staan dezelfde recepten als in e-book deel 1 t/m deel 4 (' },
-      { t: '141 recepten totaal', b: true },
-      { t: '). De recepten uit e-book deel 5 en deel 6 (' },
-      { t: '61 nieuwe recepten', b: true },
-      { t: ') zijn alleen digitaal beschikbaar.' },
+      { t: 'Knjiga s trdimi platnicami vsebuje enake recepte kot e-knjige od 1. do 4. dela (' },
+      { t: 'skupaj 141 receptov', b: true },
+      { t: '). Recepti iz e-knjig, del 5 in 6 (' },
+      { t: '61 novih receptov', b: true },
+      { t: ') pa so na voljo samo v digitalni obliki.' },
     ],
-    pricePerRecipe: { pre: 'Slechts', amount: '€ 0,38', post: 'cent /recept' },
+    pricePerRecipe: { pre: 'Samo', amount: '€ 0,07', post: 'na recept' },
     book: {
-      title: 'Slowcooken',
-      subtitle: 'Simpel & Smaakvol',
-      author: 'Joyce van de Pas',
-      badge: '141 recepten',
-      spine: 'SLOWCOOKEN',
+      title: 'Počasno kuhanje',
+      subtitle: 'Enostavno in okusno',
+      author: 'Maja Novak',
+      badge: '141 receptov',
+      spine: 'POČASNO KUHANJE',
     },
-    imageAlt: 'Slowcooker gerecht met mals stoofvlees en verse groenten, klaar om te serveren',
+    imageAlt: 'Jed iz slow cookerja z mehko govedino in svežo zelenjavo, pripravljena za serviranje',
   },
 
   valueProps: [
     {
       icon: 'pot',
-      title: 'Om 17.00 zó aan tafel',
-      text: 'Met ingrediënten uit de supermarkt én duidelijke uitleg.',
+      title: 'Večerja na mizi točno ob 19.00',
+      text: 'Z običajnimi sestavinami iz trgovine in preprostimi, jasnimi navodili.',
     },
     {
       icon: 'clock',
-      title: 'Korte voorbereiding',
-      text: 'In een handomdraai het eten op tafel.',
+      title: 'Minimalna priprava',
+      text: 'Hrano postavite na mizo v dobesedno nekaj minutah.',
     },
     {
       icon: 'chef',
-      title: 'Koken als een chefkok',
-      text: 'Restaurant-like, maar dan zelf gemaakt!',
+      title: 'Kuhanje kot pravi šef',
+      text: 'Okus kot v vrhunski restavraciji, a pripravljeno kar doma!',
     },
   ],
 
   story: {
-    heading: 'Stressvrij avondeten',
+    heading: 'Večerja brez kančka stresa',
     paragraphs: [
-      'Heb jij gebrek aan inspiratie als je het avondeten moet bedenken?',
-      'En tijdens de avondspits tijd tekort om lekker, gevarieerd én gezond te koken?',
-      'Ik herken die uitdagingen zo goed!',
+      'Se tudi tebi kdaj ustavi, ko moraš razmisliti, kaj sploh skuhati za večerjo?',
+      'In v največji norišnici po službi preprosto zmanjka časa za nekaj okusnega, raznolikega in zdravega?',
+      'Še kako dobro te razumem!',
     ],
     highlightRich: [
-      { t: 'Maar tegenwoordig zet ik binnen no-time ' },
-      { t: 'zalige slowcooker gerechten', hi: true },
-      { t: ' op tafel én ' },
-      { t: 'bespaar veel tijd', hi: true },
+      { t: 'Toda danes, zahvaljujoč slow cookerju, v hipu postrežem ' },
+      { t: 'vrhunsko okusne jedi', hi: true },
+      { t: ' in hkrati ' },
+      { t: 'prihranim ogromno časa', hi: true },
       { t: '!' },
     ],
-    question: 'Ook stressvrij rond 17.00 aan tafel?',
-    answer: 'Dan zijn mijn gezonde én lekkere recepten (141 in totaal) een uitkomst voor jou!',
-    closer: "Gewoon 's avonds gelijk lekker aan tafel aanschuiven, wie wil dat nu niet?",
-    imageAlt: 'Dampende slowcooker stoofpot met groenten, vers geserveerd op tafel',
+    question: 'Si tudi ti želiš mirno večerjo točno ob 19.00?',
+    answer: 'Potem bo mojih 141 zdravih in okusnih receptov prava rešitev zate!',
+    closer: 'Preprosto sedeš za mizo in uživaš ob dobri hrani – le kdo si tega ne bi želel?',
+    imageAlt: 'Odlično skuhana enolončnica z zelenjavo, ki se še kadi iz slow cookerja naravnost na mizo',
   },
 
   buyerReviews: {
-    heading: 'Wat andere kopers zeggen:',
+    heading: 'Kaj pravijo tisti, ki so knjigo že kupili:',
     items: [
       {
-        name: 'Mir',
+        name: 'Marija',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Ik heb onlangs alle drie de ebooks…',
+        title: 'Pred kratkim sem vzela vse tri e-knjige…',
         quote:
-          'Ik heb onlangs alle drie de ebooks gekocht en ben er helemaal weg van! Ik heb er al meerdere keren recepten uit gekookt in mijn crock pot. Het is allemaal even lekker en makkelijk. Ik kook graag voor meerdere dagen en dat gaat super. De recepten zijn duidelijk en ook de bereidingstijd etc klopt goed! Ik wacht op nummer 4!',
+          'Kupila sem vse e-knjige in sem naravnost navdušena! Že nekajkrat sem kuhala po njih v svojem crock-potu. Vse je tako preprosto in okusno. Rada skuham za nekaj dni vnaprej in obnese se super. Recepti so zelo jasni in čas kuhanja je popolnoma natančen! Komaj čakam številko 4!',
       },
       {
-        name: 'roelina Watzema-Postma',
+        name: 'Urška Vidmar',
         source: 'Google',
         rating: 5,
-        title: 'Zeker de moeite waard!',
+        title: 'Zagotovo vredna nakupa!',
         quote:
-          'Ik heb paar weken terug het slowcooker boek gekocht en wat werd ik er blij van toen ik het boek open sloeg. Het zit boordevol lekkere recepten, het staat goed aangegeven welke stappen je moet volgen en hoelang het in de slowcooker maken. Je vindt ook alle recepten voorin het wordt super aangeven. Zeker de moeite waard om het boek te kopen!!',
+          'Knjigo sem kupila pred nekaj tedni in bila navdušena takoj, ko sem jo odprla. Polna je odličnih receptov, koraki so popolnoma razloženi, vključno s tem, koliko časa se jed kuha. Na začetku je res priročen seznam receptov. Zagotovo vredna vsakega centa!!',
       },
       {
-        name: 'Annette Knijff',
+        name: 'Anja Horvat',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Het 3e kookboek van Joyce…',
+        title: 'Tretja Majina knjiga…',
         quote:
-          'Het 3e kookboek van Joyce natuurlijk ook gekocht en weer nog meer heerlijke recepten! Haar recepten zijn lekker, overzichtelijk, verse ingrediënten, verrassend! Ik krijg er veel inspiratie van en nog meer plezier om te koken!',
+          'Seveda sem si priskrbela tudi tretjo Majino knjigo in spet sem očarana! Njeni recepti so noro okusni, pregledni, s svežimi sestavinami in res presenetljivimi kombinacijami! Daje mi ogromno navdiha in zdaj kuham z še večjim veseljem!',
       },
       {
-        name: 'Luenda',
+        name: 'Tjaša',
         source: 'Trustpilot',
         rating: 4,
-        title: 'Heerlijke recepten',
+        title: 'Fantastični recepti',
         quote:
-          'Heerlijke recepten. Eerste recept was gelijk goed gelukt, met andere kookboeken was het niet altijd gelijk goed. Deze kookboeken zijn echt een aanrader.',
+          'Zelo okusne stvari. Že prvi recept mi je uspel do popolnosti, kar pri drugih knjigah ni vedno pravilo. Priporočam iz srca.',
       },
       {
-        name: 'H V',
+        name: 'Tomaž Z.',
         source: 'Google',
         rating: 5,
-        title: 'Het beste boek over slowcooken',
+        title: 'Najboljša knjiga za počasno kuhanje',
         quote:
-          'Heb het kookboek voor mijzelf gekocht en er staan enorm veel lekkere maar makkelijke recepten in. Stap voor stap uitgelegd met eenvoudige ingrediënten. En het lukt altijd! Op het gebied van slowcooken is dit het beste boek dat ik ben tegengekomen! Een aanrader!',
+          'Vzel sem jo zase in notri je ogromno enostavnih, a noro okusnih receptov. Vse je razloženo korak za korakom z dostopnimi sestavinami. In vedno uspe! To je najboljša knjiga za slow cooker, kar sem jih našel. Toplo priporočam!',
       },
       {
-        name: 'Melanie van Dijk',
+        name: 'Mojca Kranjc',
         source: 'Trustpilot',
         rating: 5,
-        title: 'Heb deel 1 en 2 gekocht van slowcooker…',
+        title: 'Kupila sem 1. in 2. del za slow cooker…',
         quote:
-          'Heb deel 1 en 2 gekocht van slowcooker recepten wat een leuk recepten en lekker ik raad iedereen aan om deze te kopen en proberen hartstikke leuk!',
+          'Kupila sem prva dva dela in kakšni recepti so to! Tako so okusni, da priporočam res vsakemu, naj jih vzame in poskusi, v kuhinji je spet zabavno!',
       },
     ],
   },
 
   inspiration: {
-    heading: 'Nooit meer inspiratie gebrek',
-    subheading: 'Herken jij dit?',
+    heading: 'Konec ugibanja, kaj skuhati',
+    subheading: 'Ti zveni znano?',
     paragraphs: [
-      'Je struint uren op internet naar het perfecte gerecht om in de slowcooker te maken.... je denkt iets gevonden te hebben en het uiteindelijke resultaat? Een waterig gerecht met weinig smaak.',
-      'Je bent niet de enige!',
-      'Maar het kan anders.',
+      'Ure in ure brskaš po spletu, da bi našel tisto popolno jed za slow cooker... misliš, da si našel nekaj dobrega, na koncu pa je rezultat? Vodena brozga brez pravega okusa.',
+      'Nisi edini!',
+      'Ampak gre tudi drugače.',
     ],
     highlight:
-      'Met dit kookboek hoef je maar 2x per jaar hetzelfde te eten, zoveel variatie heb je op je aanrecht liggen.',
-    cta: 'Ja, geef mij direct al die inspiratie!',
-    priceLabel: 'Nú voor',
-    price: '€ 54,95',
+      'S to kuharsko knjigo boš isto jed jedel le dvakrat na leto – toliko raznolikosti boš imel v svoji kuhinji.',
+    cta: 'Da, vse te recepte želim takoj!',
+    priceLabel: 'Samo zdaj za',
+    price: '€ 9,90',
   },
 
   benefits: {
-    heading: 'Jouw voordelen op een rijtje',
+    heading: 'Tvoje prednosti na kratko',
     items: [
       {
-        title: "176 pagina's dik",
-        text: "Vol heerlijke recepten (141 stuks!), maar ook met extra tips, kooktijden en meer slowcooker informatie.",
+        title: '14-dnevna garancija',
+        text: 'Nakupuješ brez tveganja. Če ne boš zadovoljen, imaš na voljo 14-dnevno garancijo za celotno vračilo kupnine.',
       },
       {
-        title: 'Gezond en smaakvol',
-        text: 'Gerechten met maximale smaak én op een gezonde basis met veel groenten zonder pakjes en zakjes.',
+        title: 'Zdravi in okusni obroki',
+        text: 'Jedi z maksimalnim okusom, pripravljene na zdravi osnovi, z veliko zelenjave in brez umetnih polizdelkov.',
       },
       {
-        title: 'Gewone ingrediënten',
-        text: 'Alle ingrediënten voor mijn recepten zijn gewoon in de supermarkt verkrijgbaar.',
+        title: 'Preproste sestavine',
+        text: 'Vse sestavine za moje recepte najdeš v čisto vsaki lokalni trgovini.',
       },
       {
-        title: 'Korte voorbereiding',
-        text: 'Duidelijke stap-voor-stap uitleg en een korte voorbereidingstijd: zet jij zonder veel werk een heerlijke maaltijd op tafel.',
+        title: 'Hitra priprava',
+        text: 'Z jasnimi navodili po korakih pripraviš odlično večerjo, ne da bi ure in ure stal za štedilnikom.',
       },
     ],
     categories: [
-      'Heerlijke stoofvlees recepten',
-      'Verrassende soepen',
-      "Zalig comfort food zoals risotto's, maar ook lekkere pasta-, kip- en visgerechten",
+      'Mehka in sočna kuhana govedina',
+      'Presenetljivo okusne juhe',
+      'Domača hrana za dušo, kot je rižota, in fantastični recepti s testeninami, piščancem in ribo',
     ],
   },
 
   socialReviews: {
-    heading: 'Wat ze op social media zeggen',
+    heading: 'Kaj pravijo ljudje na družbenih omrežjih',
     items: [
       {
-        name: 'Carola Van de Steeg',
+        name: 'Karmen Zupan',
         source: 'WhatsApp',
         quote:
-          'Ja ben er echt zo blij mee, de witlof was echt heerlijk, de boerenkool zo lekker, billetjes in het gras echt een topper. Ik hou wel van de Hollandse pot. Maandag maak ik de chili con carne met een gepofte zoete aardappel.',
+          'Tako sem vesela, radič je bil vrhunski, ohrovt prav tako, recept s klobasami pa je absolutni hit. Obožujem domačo hrano. V ponedeljek delam chili con carne s pečenim sladkim krompirjem.',
       },
       {
-        name: 'Marjon Spaandonk',
+        name: 'Špela Mlakar',
         source: 'WhatsApp',
         quote:
-          'Vandaag de Orzo weer op, die is zo ontzettend lekker, ik ben blij met je recepten!',
+          'Danes smo spet jedli ješprenj, bil je noro okusen. S tvojimi recepti sem se dobesedno prerodila!',
       },
       {
-        name: 'Alice Bijl - Roeters',
+        name: 'Alja Bizjak',
         source: 'Facebook',
         quote:
-          'Het is ongelooflijk lekker!! Ik heb nog wat sambal toegevoegd. Mijn man vind het restaurant waardig!!',
+          'Noro okusno!! Dodala sem še malo pikantnosti za piko na i. Moj mož je rekel, da je jed vredna restavracije!!',
       },
       {
-        name: 'Katrien Gorp',
+        name: 'Katja Golob',
         source: 'Facebook',
         quote:
-          'Gisteren het boek binnen gekregen en vandaag de tomatensoep gemaakt. Goedgekeurd door mijn jongens dus die komt vaker op het menu.',
+          'Včeraj sem dobila knjigo in danes takoj skuhala paradižnikovo juho. Moji fantje so jo 100% odobrili, tako da zagotovo pride na redni jedilnik.',
       },
       {
-        name: 'Carla Vilé',
+        name: 'Klara Kolar',
         source: 'Facebook',
-        quote: 'Vandaag de soto heerlijk!!!!!',
+        quote: 'Danes sem naredila piščančjo soto juho, res je huda!!!!!',
       },
       {
-        name: 'henkemifsud',
+        name: 'tomaz_m',
         source: 'Instagram',
-        quote: 'Mooi boek met heerlijke recepten.',
+        quote: 'Zelo dobra knjiga z odličnimi recepti.',
       },
     ],
   },
 
   showcase: {
-    heading: 'Tijd om iedereen omver te blazen met je gerechten!',
+    heading: 'Čas je, da doma požanješ aplavz!',
     items: [
-      { title: 'Heerlijke stoofvlees recepten', imageAlt: 'Mals stoofvlees uit de slowcooker met wortels en kruiden' },
-      { title: 'Heerlijke soepen', imageAlt: 'Verse, romige soep bereid in de slowcooker' },
+      { title: 'Meso, ki se stopi v ustih', imageAlt: 'Mehko meso iz slow cookerja s korenčkom in zelišči' },
+      { title: 'Fantastične juhe', imageAlt: 'Sveža, kremasta juha, pripravljena v slow cookerju' },
     ],
   },
 
   finalCta: {
-    kicker: 'Slowcooker chefkok worden met gemak!',
-    heading: 'Laat de slowcooker je keuken veroveren!',
-    lead: 'Ga voor heerlijke, gezonde én gemakkelijke maaltijden.',
+    kicker: 'Postani masterchef za slow cooker brez truda!',
+    heading: 'Naj slow cooker preobrazi tvojo kuhinjo!',
+    lead: 'Izberi okusno, zdravo in preprosto domačo hrano.',
     paragraphs: [
-      'Verander je kookervaring met mijn slowcooker recepten. Ontdek zorgvuldig geselecteerde gerechten, handige tips en trucs, en geniet van smaakvolle maaltijden zonder gedoe.',
-      'Laat je vandaag nog inspireren en bespaar zeeën van tijd met zoeken naar recepten én het koken ervan!',
+      'Spremeni svoj način kuhanja z mojimi recepti. Odkrij skrbno izbrane jedi, zvite trike in uživaj v okusnih večerjah brez odvečnega stresa.',
+      'Najdi navdih že danes in si prihrani ure in ure brskanja za recepti ter stanja za štedilnikom!',
     ],
-    cta: 'Bestel nu dit prachtige kookboek',
-    ctaNote: 'Nooit meer zoeken naar lekkere recepten!',
-    imageAlt: 'Het slowcooker kookboek met een dampend gerecht ernaast',
+    cta: 'Naroči to neverjetno knjigo zdaj',
+    ctaNote: '14-dnevna garancija! Nikoli več ne razmišljaj, kaj skuhati!',
+    imageAlt: 'Kuharska knjiga za slow cooker poleg sveže skuhane jedi, ki se kadi',
   },
 
   ratings: {
-    heading: 'Reviews',
+    heading: 'Ocene',
     items: [
       {
         platform: 'Trustpilot',
         score: '4,8',
         max: '5',
         count: '208',
-        countLabel: 'reviews',
-        note: 'Geclaimd profiel',
+        countLabel: 'mnenj',
+        note: 'Preverjen profil',
       },
       {
         platform: 'Google',
         score: '4,8',
         max: '5',
         count: '89',
-        countLabel: 'reviews',
-        note: 'Mediabedrijf in Schijndel',
+        countLabel: 'mnenj',
+        note: 'Medijska agencija',
       },
     ],
   },
 
   testimonials: {
-    heading: 'Dit zeggen anderen over mijn recepten',
+    heading: 'Še več mnenj o mojih receptih',
     items: [
       {
-        title: 'Iedereen eet zijn bord leeg!',
+        title: 'Vsi pojedo porcije do konca!',
         quote:
-          'Sinds ik met jouw kookboek kook eten ook mijn pubers hun bord áltijd leeg zonder te klagen, ze vinden alles lekker!',
+          'Odkar kuham po tvoji knjigi, celo moji najstniki pojedo vse brez pritoževanja, čisto vse jim je všeč!',
       },
       {
-        title: 'Ik hoef alleen nog maar te kiezen',
+        title: 'Ostane mi le še, da izberem',
         quote:
-          'Ik vind het fantastisch! Zoveel variatie dat ik alleen maar even hoef te bladeren om weer iets zaligs op tafel te zetten.',
+          'Preprosto fantastično! Izbira je tako velika, da samo prelistam nekaj strani in že vem, kaj okusnega bom postavila na mizo.',
       },
       {
-        title: 'Gewoon top!',
+        title: 'Čisti top!',
         quote:
-          'Nooit gedacht dat ik zo lekker zou kunnen koken, met zo weinig moeite. Het is gewoon top!',
+          'Nikoli si nisem mislila, da lahko tako okusno kuham s tako malo truda. Čisti top!',
       },
     ],
-    cta: 'Bestel nu',
+    cta: 'Naroči zdaj',
   },
 
   about: {
-    heading: 'Iets meer over mij...',
-    name: 'Joyce van de Pas',
-    intro: 'Hi, ik ben Joyce van de Pas, slowcooker liefhebber van het eerste uur',
+    heading: 'Nekaj več o meni...',
+    name: 'Maja Novak',
+    intro: 'Živijo, sem Maja Novak in sem zaprisežena oboževalka slow cookerja',
     paragraphs: [
-      "Ik heb de slowcooker jaren geleden ooit ontvangen als cadeau en zo ben ik 'besmet' geraakt met het slowcookervirus.",
-      'Al meer dan 14 jaar experimenteer ik er op los met de slowcooker en ik gebruik hem zeker 3-4 keer per week.',
-      'Ik ben getrouwd en heb twee pubers; lang leve de drukke tijd van opgroeiende kinderen, verschillende roosters qua school en werk én alle diverse trainingstijden van sporten. Zonder de slowcooker zou het avondeten in ons gezin een stuk ingewikkelder en stressvoller zijn!',
-      'Wil je meer over mij weten, over mijn kookboek, slowcooker community of online slowcooker cursus? Stuur me gerust een mailtje, ik help je graag verder!',
+      'Pred leti sem slow cooker dobila za darilo in se dobesedno "okužila" s čarovnijo počasnega kuhanja.',
+      'Zdaj že več kot 14 let pogumno eksperimentiram in aparat uporabljam vsaj 3 do 4-krat na teden.',
+      'Sem poročena in imam dva najstnika; naj živi norišnica z odraščajočimi otroki, različnimi urniki za šolo in službo ter stotinami treningov. Brez slow cookerja bi bila večerja v naši družini veliko bolj zapletena in stresna naloga!',
+      'Želiš izvedeti več o meni, moji knjigi ali naši skupnosti za počasno kuhanje? Napiši mi e-sporočilo, z veseljem ti pomagam!'
     ],
-    cta: 'YESS, ik wil aan de slag met je kookboek',
-    imageAlt: 'Vers en kleurrijk gerecht, met liefde thuis bereid met de slowcooker',
+    cta: 'DA, želim začeti kuhati po knjigi',
+    imageAlt: 'Sveža in barvita jed, z ljubeznijo pripravljena doma v slow cookerju',
   },
 
   closing: {
-    heading: 'Recepten in kookboek',
-    primaryCta: 'Kookboek bestellen',
-    altCta: 'Nee, ik ga liever voor de e-books',
+    heading: 'Recepti v knjigi',
+    primaryCta: 'Naroči knjigo',
+    altCta: 'Ne, raje bi samo e-knjige',
   },
 
   footer: {
-    brand: 'Slowcooker kookboek',
-    author: 'door Joyce van de Pas',
-    tagline: 'Stressvrij, gezond én lekker koken met de slowcooker — 141 recepten die altijd lukken.',
-    copyright: '© 2026 Mamsatwork · Alle rechten voorbehouden.',
+    brand: 'Kuharska knjiga za slow cooker',
+    author: 'avtorice Maje Novak',
+    tagline: 'Kuhanje brez stresa, zdravo in okusno — 141 receptov, ki vedno uspejo.',
+    copyright: '© 2026 Mamsatwork · Vse pravice pridržane.',
     links: [
-      { label: 'Algemene voorwaarden', href: '#' },
-      { label: 'Privacybeleid', href: '#' },
-      { label: 'Contact', href: '#' },
+      { label: 'Splošni pogoji', href: '#' },
+      { label: 'Politika zasebnosti', href: '#' },
+      { label: 'Kontakt', href: '#' },
     ],
   },
 };
