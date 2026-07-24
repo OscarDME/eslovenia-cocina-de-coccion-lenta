@@ -36,15 +36,6 @@ export const copy = {
       stars: 5,
     },
     ctaPrimary: { label: 'Naroči kot e-knjigo (PDF)', sub: 'ugodneje in takoj v tvojem e-nabiralniku' },
-    ctaSecondary: { label: 'Naroči knjigo s trdimi platnicami', sub: 'z dostavo po Sloveniji' },
-    ctaTertiary: { label: 'Naroči knjigo s trdimi platnicami', sub: 'z dostavo v tujino' },
-    noteRich: [
-      { t: 'Knjiga s trdimi platnicami vsebuje enake recepte kot e-knjige od 1. do 4. dela (' },
-      { t: 'skupaj 141 receptov', b: true },
-      { t: '). Recepti iz e-knjig, del 5 in 6 (' },
-      { t: '61 novih receptov', b: true },
-      { t: ') pa so na voljo samo v digitalni obliki.' },
-    ],
     pricePerRecipe: { pre: 'Samo', amount: '€ 0,07', post: 'na recept' },
     book: {
       title: 'Počasno kuhanje',
@@ -65,7 +56,7 @@ export const copy = {
     {
       icon: 'clock',
       title: 'Minimalna priprava',
-      text: 'Hrano postavite na mizo v dobesedno nekaj minutah.',
+      text: 'Hrano na mizo postaviš dobesedno v nekaj minutah.',
     },
     {
       icon: 'chef',
@@ -77,8 +68,8 @@ export const copy = {
   story: {
     heading: 'Večerja brez kančka stresa',
     paragraphs: [
-      'Se tudi tebi kdaj ustavi, ko moraš razmisliti, kaj sploh skuhati za večerjo?',
-      'In v največji norišnici po službi preprosto zmanjka časa za nekaj okusnega, raznolikega in zdravega?',
+      'Se tudi tebi kdaj zatakne, ko moraš izbrati, kaj sploh skuhati za večerjo?',
+      'In sredi popoldanskega kaosa po službi preprosto zmanjka časa za nekaj okusnega, raznolikega in zdravega?',
       'Še kako dobro te razumem!',
     ],
     highlightRich: [
@@ -190,6 +181,48 @@ export const copy = {
     ],
   },
 
+  bonuses: {
+    eyebrow: 'Ekskluzivni bonusi',
+    heading: 'Zraven prejmeš 5 brezplačnih bonusov',
+    subheading: 'Da bo kuhanje s slow cookerjem še preprostejše – vse to je tvoje takoj ob nakupu, brez doplačila.',
+    freeWord: 'GRATIS',
+    items: [
+      {
+        tag: 'Bonus 1',
+        title: 'Jedilnik za 4 tedne',
+        text: '28 večerij, že vnaprej razporejenih po dnevih. Konec vsakodnevnega vprašanja »kaj pa danes skuham?« – samo odpreš, pogledaš in kuhaš.',
+        value: '€ 14,90',
+      },
+      {
+        tag: 'Bonus 2',
+        title: 'Samodejni nakupovalni seznami',
+        text: 'Za vsak teden že pripravljen seznam, urejen po oddelkih trgovine. V trgovino greš enkrat in ničesar ne pozabiš.',
+        value: '€ 9,90',
+      },
+      {
+        tag: 'Bonus 3',
+        title: 'Vodnik »Nikoli več vodeno ali brez okusa«',
+        text: 'Pregledna tabela časov kuhanja (nizka in visoka stopnja), zlata pravila in trik, kako v slow cooker prilagodiš čisto vsak recept. Konec brozge brez okusa.',
+        value: '€ 12,90',
+      },
+      {
+        tag: 'Bonus 4',
+        title: 'Vodnik za batch cooking in zamrzovanje',
+        text: '»Skuhaj enkrat, jej vso teden.« Kako podvojiš recepte, pametno napolniš zamrzovalne vrečke in koliko časa jedi ostanejo sveže.',
+        value: '€ 12,90',
+      },
+      {
+        tag: 'Bonus 5',
+        title: 'Zbirka sladic iz slow cookerja',
+        text: 'Okoli 25 receptov za sladice, ki jih pripraviš kar v slow cookerju. Prava pika na i vsakega kosila in zajamčen nasmeh za mizo.',
+        value: '€ 19,90',
+      },
+    ],
+    totalLabel: 'Skupna vrednost vseh bonusov',
+    totalValue: '€ 70,50',
+    freeLine: 'Danes je vse to tvoje povsem GRATIS.',
+  },
+
   socialReviews: {
     heading: 'Kaj pravijo ljudje na družbenih omrežjih',
     items: [
@@ -243,8 +276,8 @@ export const copy = {
     heading: 'Naj slow cooker preobrazi tvojo kuhinjo!',
     lead: 'Izberi okusno, zdravo in preprosto domačo hrano.',
     paragraphs: [
-      'Spremeni svoj način kuhanja z mojimi recepti. Odkrij skrbno izbrane jedi, zvite trike in uživaj v okusnih večerjah brez odvečnega stresa.',
-      'Najdi navdih že danes in si prihrani ure in ure brskanja za recepti ter stanja za štedilnikom!',
+      'Spremeni svoj način kuhanja z mojimi recepti. Odkrij skrbno izbrane jedi, pametne kuhinjske trike in uživaj v okusnih večerjah brez odvečnega stresa.',
+      'Navdih najdeš že danes in si prihraniš ure iskanja receptov ter dolge ure pred štedilnikom!',
     ],
     cta: 'Naroči to neverjetno knjigo zdaj',
     ctaNote: '14-dnevna garancija! Nikoli več ne razmišljaj, kaj skuhati!',
